@@ -1,0 +1,12 @@
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Domain\bin\Debug\net8.0\AheraTaera.Domain.deps.json
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Domain\bin\Debug\net8.0\AheraTaera.Domain.dll
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Domain\bin\Debug\net8.0\AheraTaera.Domain.pdb
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Domain\obj\Debug\net8.0\AheraTaera.Domain.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Domain\obj\Debug\net8.0\AheraTaera.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Domain\obj\Debug\net8.0\AheraTaera.Domain.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Domain\obj\Debug\net8.0\AheraTaera.Domain.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Domain\obj\Debug\net8.0\AheraTaera.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Domain\obj\Debug\net8.0\AheraTaera.Domain.dll
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Domain\obj\Debug\net8.0\refint\AheraTaera.Domain.dll
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Domain\obj\Debug\net8.0\AheraTaera.Domain.pdb
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Domain\obj\Debug\net8.0\ref\AheraTaera.Domain.dll

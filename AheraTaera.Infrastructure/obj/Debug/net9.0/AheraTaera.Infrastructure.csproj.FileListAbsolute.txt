@@ -1,0 +1,11 @@
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Infrastructure\bin\Debug\net9.0\AheraTaera.Infrastructure.deps.json
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Infrastructure\bin\Debug\net9.0\AheraTaera.Infrastructure.dll
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Infrastructure\bin\Debug\net9.0\AheraTaera.Infrastructure.pdb
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Infrastructure\obj\Debug\net9.0\AheraTaera.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Infrastructure\obj\Debug\net9.0\AheraTaera.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Infrastructure\obj\Debug\net9.0\AheraTaera.Infrastructure.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Infrastructure\obj\Debug\net9.0\AheraTaera.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Infrastructure\obj\Debug\net9.0\AheraTaera.Infrastructure.dll
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Infrastructure\obj\Debug\net9.0\refint\AheraTaera.Infrastructure.dll
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Infrastructure\obj\Debug\net9.0\AheraTaera.Infrastructure.pdb
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Infrastructure\obj\Debug\net9.0\ref\AheraTaera.Infrastructure.dll
